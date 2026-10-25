@@ -384,6 +384,8 @@ def register(ctx):
         try:
             from agent.subagent_lifecycle import SubagentLaunchRequest
 
+import utils.transport
+import utils.session
             lifecycle = ctx.subagent_lifecycle
             handle = lifecycle.launch(SubagentLaunchRequest(
                 goal=task,
